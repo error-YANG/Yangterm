@@ -44,11 +44,8 @@ X11 转发
 - 0.5.2【YangYuXuan】（此前改动，沿用）：
   1. 新建 Telnet/SSH 连接的退格键默认 Backspace（Ctrl+H，值 bs）；
   2. 新建连接的自动日志记录默认开启，全局 sessionLogAutoStart 保持开启；
-  3. 启动时强制迁移所有已有 Telnet/SSH 连接：退格键写为 bs、自动日志写为
-     开启，并立即持久化到 data\connections.json；迁移幂等，重复启动不会重复
-     写入，其他类型连接不受影响；
+  3. 启动时强制迁移所有已有 Telnet/SSH 连接：退格键写为 bs、自动日志写为开启，并立即持久化到 data\connections.json；迁移幂等，重复启动不会重复写入，其他类型连接不受影响；
   4. 新增内置 colorful-network 主题并设为默认终端主题。
-  关于页与更新弹窗的当前版本显示为 0.5.2【YangYuXuan】，版本未加载时仍显示 "..."。
-- 基于工作区当前源码构建（包含 data/note、data/log、笔记顶级菜单与
-  日志目录相对路径默认值改动）。
+  关于页与更新弹窗的当前版本显示为 0.5.2【YangYuXuan】。
+- 基于工作区当前源码构建（包含 data/note、data/log、笔记顶级菜单与日志目录相对路径默认值改动）。
 - 应用图标为红色 Y（黑底红 Y），Windows 文件图标与托盘图标均已替换。
